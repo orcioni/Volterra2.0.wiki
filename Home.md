@@ -5,6 +5,7 @@ It is an Orthogonal method for the Identification of Volterra series. It is an e
 **1. Reduced identification uncertainty in diagonal kernel points.**
 
 **2. Possibility to identify each Volterra kernel with an input with different variance.**
+
 This feature reduces the identification noise on lower order kernels and improve the "resolution" on higher order kernels. It is meant to reduce the problem of "locality" of Volterra kernel identification.
 
 For reference see:
